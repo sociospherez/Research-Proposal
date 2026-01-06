@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Annex B — Threat Scoring Instrument</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      margin: 24px;
+      line-height: 1.65;
+      max-width: 920px
+    }
+
+    h1,
+    h2 {
+      line-height: 1.25
+    }
+
+    .meta {
+      color: #555
+    }
+
+    .box {
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 14px;
+      margin: 14px 0;
+      background: #fafafa
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px
+    }
+
+    th,
+    td {
+      border: 1px solid #e3e3e3;
+      padding: 10px;
+      vertical-align: top;
+      font-size: 14px
+    }
+
+    th {
+      background: #f1f3f7;
+      text-align: left
+    }
+
+    .small {
+      font-size: 13px;
+      color: #555
+    }
+
+    input {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ddd;
+      border-radius: 8px
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Annex B — AI-Enabled Cyber Threat Scoring Instrument</h1>
+  <p class="meta"><strong>Instrument type:</strong> Quantitative (Risk Scoring: Likelihood × Impact)</p>
+
+  <div class="box">
+    <h2>Purpose</h2>
+    <p>
+      To quantify expert assessment of AI-enabled cyber threats to support structured prioritisation and comparison
+      across scenarios.
+    </p>
+
+    <h2>Scoring Definitions</h2>
+    <p><strong>Likelihood (L)</strong></p>
+    <ul>
+      <li>1 — Rare / theoretical</li>
+      <li>2 — Unlikely</li>
+      <li>3 — Plausible</li>
+      <li>4 — Likely</li>
+      <li>5 — Highly likely / observed</li>
+    </ul>
+
+    <p><strong>Impact (I)</strong></p>
+    <ul>
+      <li>1 — Minor, localised disruption</li>
+      <li>2 — Limited sector-level impact</li>
+      <li>3 — Significant operational disruption</li>
+      <li>4 — Severe national-level disruption</li>
+      <li>5 — Strategic national security impact</li>
+    </ul>
+
+    <h2>Risk Calculation</h2>
+    <p><strong>Risk Score = L × I</strong> (range: 1–25)</p>
+    <p class="small">Higher scores indicate higher strategic risk.</p>
+  </div>
+
+  <div class="box">
+    <h2>Threat Scoring Sheet</h2>
+    <p class="small">
+      Participant Code: ________ &nbsp;&nbsp; Sector: ________ &nbsp;&nbsp; Date: ________
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Threat Scenario</th>
+          <th>Likelihood (1–5)</th>
+          <th>Impact (1–5)</th>
+          <th>Risk (L×I)</th>
+          <th>Brief Rationale</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>AI phishing / social engineering</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Deepfakes / misinformation operations</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>AI-assisted malware automation</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>AI-driven reconnaissance / network mapping</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Data poisoning attacks against ML systems</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Supply chain compromise</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>AI-amplified insider threats</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="small">
+      Optional extension (planned): Add financial-system exploitation (fraud/laundering/illicit flows) as an additional
+      scenario.
+    </p>
+  </div>
+
+  <p class="small">
+    <a href="./thesis.html">Back to main document</a>
+  </p>
+</body>
+
+</html>
