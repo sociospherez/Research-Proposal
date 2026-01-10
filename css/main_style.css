@@ -168,10 +168,10 @@
     }
 
     .figure .placeholder {
-      height: 180px;
+      height: auto;
       border-radius: 12px;
       border: 1px dashed rgba(17, 24, 39, 0.22);
-      display: flex;
+      display: inline-block;
       align-items: center;
       justify-content: center;
       color: var(--muted);
@@ -222,6 +222,17 @@
     }
 
     .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+      margin-left: 6px;
+      background: #fff;
+    }
+
+    .pill    {
       display: inline-block;
       padding: 2px 8px;
       border-radius: 999px;
