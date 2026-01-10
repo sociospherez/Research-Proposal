@@ -44,13 +44,13 @@
     }
 
     nav {
-      position: sticky;
+      position: inherit;
       top: 0;
-      height: 100vh;
+      height: auto;
       overflow: auto;
       background: var(--panel);
       border-right: 1px solid var(--border);
-      padding: 18px 14px;
+      padding: 18px 4px;
     }
 
     .brand {
@@ -86,7 +86,7 @@
     }
 
     .navgroup a {
-      display: block;
+      display: inline-block;
       padding: 8px 10px;
       border-radius: 10px;
       color: var(--text);
@@ -103,7 +103,7 @@
 
     main {
       padding: 26px 26px 60px;
-      max-width: 1050px;
+
     }
 
     .hero {
@@ -165,19 +165,18 @@
       padding: 12px;
       background: #fbfcff;
       margin: 14px 0;
+
     }
 
     .figure .placeholder {
-      height: auto;
+      height: 100%;
       border-radius: 12px;
       border: 1px dashed rgba(17, 24, 39, 0.22);
-      display: inline;
-      align-items: center;
-      justify-content: center;
+      text-align: center;
       color: var(--muted);
       font-size: 13px;
       background: #ffffff;
-      text-align: center;
+
     }
 
     .caption {
@@ -230,10 +229,10 @@
       color: var(--muted);
       font-size: 12px;
       margin-left: 6px;
-      background: #fff;
+      background: #8cffb39c;
     }
 
-    .pill    {
+    .pill .instrument  {
       display: inline-block;
       padding: 2px 8px;
       border-radius: 999px;
@@ -241,7 +240,7 @@
       color: var(--muted);
       font-size: 12px;
       margin-left: 6px;
-      background: #fff;
+      background: #7d3f3f;
     }
 
     .note {
@@ -262,8 +261,9 @@
       }
 
       nav {
-        position: relative;
-        height: auto;
+
+        position: absolute;
+        max-width: fit-content;
       }
     }
 
@@ -278,8 +278,8 @@
       }
 
       main {
-        max-width: none;
-        padding: 0;
+        max-width: 1020px;
+        padding: 0, 0,0 30px;
       }
 
       section,
@@ -293,3 +293,130 @@
         text-decoration: underline;
       }
     }
+/* =========================================================
+   CLEAN PATCH — UI + Validation Fixes
+   Drop this at the VERY END of your main_style.css
+   (keeps your existing styles intact, fixes print bug,
+   and adds the new sticky/collapsible references + back-to-top)
+   ========================================================= */
+
+/* ---------- 1) FIX: invalid print padding (commas break CSS) ---------- */
+@media print {
+  main {
+    max-width: 1020px;
+    padding: 0 0 0 30px; /* was: 0, 0,0 30px */
+  }
+}
+
+/* ---------- 2) NEW: References sidebar + 3-column layout ---------- */
+/* Layout assumes: <div class="layout"> contains nav + main + aside.ref-sidebar */
+.layout {
+  display: grid;
+  grid-template-columns: 260px 1fr 320px;
+  gap: 18px;
+  align-items: start;
+}
+
+/* Tablet: hide the references sidebar to keep reading space */
+@media (max-width: 1100px) {
+  .layout {
+    grid-template-columns: 240px 1fr;
+  }
+  .ref-sidebar {
+    display: none;
+  }
+}
+
+/* Mobile: stack everything */
+@media (max-width: 820px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  nav {
+    position: relative;
+    top: auto;
+    height: auto;
+  }
+  .ref-sidebar {
+    display: block;
+    position: relative;
+    top: auto;
+  }
+}
+
+/* ---------- 3) NEW: Collapsible + sticky references panel ---------- */
+.ref-sidebar {
+  position: sticky;
+  top: 16px;
+  background: #ffffff;
+  border: 1px solid rgba(31, 41, 55, 0.12);
+  border-radius: 12px;
+  padding: 12px 12px 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.ref-sidebar details > summary {
+  cursor: pointer;
+  font-weight: 700;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(15, 118, 110, 0.06);
+}
+
+.ref-sidebar details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.ref-sidebar .ref-list {
+  margin: 10px 6px 6px 18px;
+  max-height: 58vh;
+  overflow: auto;
+  padding-right: 6px;
+}
+
+.ref-sidebar .ref-list li {
+  margin-bottom: 8px;
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+
+/* ---------- 4) NEW: Back-to-top button ---------- */
+.back-to-top {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid rgba(31, 41, 55, 0.18);
+  background: #ffffff;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.12);
+  display: none; /* JS toggles */
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 999;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.back-to-top:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.14);
+}
+
+.back-to-top:active {
+  transform: translateY(0px);
+}
+
+/* ---------- 5) Optional: selector clarification (safe, non-breaking) ---------- */
+/* If your markup uses <span class="pill instrument">...</span>, this applies.
+   If not, it does nothing (harmless). */
+.pill.instrument {}
+
+/* =========================================================
+   END PATCH
+   ========================================================= */
