@@ -412,6 +412,57 @@
   transform: translateY(0px);
 }
 
+/* Break long strings so they don’t force width */
+.content, main, p, li {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* ================================
+   FIX: Remove horizontal scrolling
+   (paste at end of CSS)
+   ================================ */
+
+/* 1) Hard stop: prevent page-level overflow */
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* 2) Grid fix: allow columns to shrink properly (prevents grid overflow) */
+.layout {
+  grid-template-columns: minmax(0, 260px) minmax(0, 1fr) minmax(0, 320px) !important;
+}
+
+/* 3) Critical: allow grid children to shrink (prevents “min-content” overflow) */
+.layout > * {
+  min-width: 0;
+}
+
+/* 4) Media/figures/images should never exceed container width */
+img, svg, video, canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 5) Tables are common culprits — wrap instead of forcing the page wide */
+table {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* If you have wide tables, make them scroll INSIDE their container (not the whole page) */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* Safety: if any table still overflows, this contains it */
+main {
+  overflow-x: hidden;
+}
+
+
 /* ---------- 5) Optional: selector clarification (safe, non-breaking) ---------- */
 /* If your markup uses <span class="pill instrument">...</span>, this applies.
    If not, it does nothing (harmless). */
