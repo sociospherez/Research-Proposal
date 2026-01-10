@@ -26,6 +26,7 @@
         <a href="#ch3">Chapter 3 - Methodology</a>
         <a href="#ch4">Chapter 4 - Results & Analysis</a>
         <a href="#ch5">Chapter 5 - Strategic Framework</a>
+        <a href="#ch6">Chapter 6 - Conclusion</a>
       </div>
 
       <div class="navgroup">
@@ -215,7 +216,7 @@
           Pakistan, independent of differences in technological maturity.
         </p>
 
-
+        
         <h4>2.5 Financial Cybercrime, Illicit Finance, and Hybrid Threat Convergence</h4>
         <p>
           The convergence of cyber operations with financial crime represents a critical yet often under-examined dimension of contemporary national security.
@@ -260,6 +261,169 @@
           AI may strengthen deterrence by improving threat detection and supporting more credible denial, yet excessive automation can heighten the risk of miscalculation or
           unintended escalation. Accordingly, the framework proposed in this study draws selectively from international best practices while avoiding wholesale transplantation:
           it prioritises institutional coherence, governance integration, human-in-the-loop control, and phased implementation aligned to Pakistan’s strategic and regulatory realities.
+        </p>
+
+      
+        <h4>2.7 AI Techniques Relevant to National Cyber Defence</h4>
+        <p>
+          Academic and practitioner literature describes several families of Artificial Intelligence techniques that are directly relevant to cyber defence. In national settings,
+          the emphasis is less on “AI as magic” and more on how specific methods improve detection fidelity, reduce analyst workload, and increase decision confidence under uncertainty.
+          Broadly, the most applicable techniques include supervised learning, unsupervised and semi-supervised anomaly detection, graph analytics, natural language processing (NLP),
+          and increasingly, foundation-model capabilities for triage and knowledge retrieval.
+        </p>
+        <p>
+          Supervised learning approaches (e.g., classification models trained on labelled malicious and benign events) are useful where high-quality labels exist, such as malware family
+          classification, phishing detection, or known intrusion signatures. However, national cyber defence often suffers from incomplete labelling, heterogeneous telemetry, and adversary
+          adaptation, which limits the reliability of purely supervised methods. Consequently, unsupervised and semi-supervised anomaly detection methods are commonly emphasised for
+          “unknown unknowns” (Sommer and Paxson, 2010). These methods learn baseline behaviour from historical logs and flag deviations in network flows, authentication patterns, endpoint
+          activity, and user behaviour. Their value is highest when embedded in a governance framework that treats outputs as investigative leads rather than automatic triggers.
+        </p>
+        <p>
+          Graph-based approaches provide particular promise in national defence because cyber environments are naturally relational: users connect to devices, devices connect to services,
+          and services connect to data. Graph analytics can represent these dependencies and identify suspicious paths, lateral movement, and privilege escalation. When combined with AI,
+          graph models can prioritise risk pathways and support attribution hypotheses by correlating indicators across sources (MITRE, n.d.). This is especially relevant for cross-sector
+          threats that traverse government, telecom, and financial systems through shared suppliers or compromised identities.
+        </p>
+        <p>
+          Natural language processing has become increasingly relevant because a substantial portion of cyber defence data is textual: threat reports, vulnerability disclosures, incident
+          tickets, policy documents, and open-source intelligence. NLP can support entity extraction (e.g., malware names, IPs, CVEs), topic clustering, and similarity search across
+          reports. For national organisations, NLP’s utility increases when it is applied to produce structured intelligence products that are auditable and traceable to sources.
+          Recent advances in large language models (LLMs) extend this capability by enabling rapid summarisation, question answering, and analyst assistance; however, these tools also raise
+          governance challenges related to hallucination, confidentiality, and supply-chain dependence, which strengthens the case for human oversight and rigorous audit controls.
+        </p>
+        <p>
+          A further literature focus concerns adversarial machine learning: the practice of manipulating model inputs or training data to degrade performance. National defenders must assume
+          that threat actors will actively probe and exploit AI systems, including by evading detection, poisoning logs, or inducing false positives to exhaust analysts (Goodfellow et al.,
+          2015). This implies that AI models require ongoing monitoring, red teaming, and resilience testing, and that AI capability must be governed as a security system in itself.
+        </p>
+
+        <h4>2.8 Human Factors, Decision Quality, and Escalation Control</h4>
+        <p>
+          A central theme in the literature on AI and security is that the most dangerous failures are not always technical; they are socio-technical. Cyber defence is conducted in
+          environments characterised by time pressure, incomplete information, and high consequence. Decision-makers must balance operational urgency with legal constraints and the strategic
+          risk of escalation. In such contexts, AI can reduce cognitive load by highlighting patterns and prioritising cases, but can also create new risks through automation bias, where
+          humans over-trust machine outputs (Parasuraman and Riley, 1997). Accordingly, human-in-the-loop design is not merely an ethical preference; it is a practical mechanism for
+          maintaining decision quality in complex environments.
+        </p>
+        <p>
+          Human oversight requires more than a “manual approve button.” Literature on trustworthy AI emphasises that oversight must be supported by explainability, traceability,
+          and operator competence. Explainability in cyber defence does not require perfect model transparency; it requires sufficient rationale to support verification: what signals
+          triggered an alert, which data sources contributed, and what confidence or uncertainty was assessed. Traceability further requires that outputs are linked to data provenance and
+          model versioning so that decisions can be audited after incidents. Operator competence requires training, playbooks, and decision authority structures that enable humans to
+          challenge or override AI recommendations when context demands.
+        </p>
+        <p>
+          Escalation control is particularly relevant to national cyber defence because defensive actions can have political effects. For example, an aggressive blocking decision may
+          disrupt legitimate cross-border flows; a public attribution statement may heighten tensions; and a retaliatory cyber operation may trigger reciprocal action. AI systems that
+          accelerate decision cycles can therefore increase escalation risk if governance does not ensure deliberation at the appropriate levels. The framework proposed in this study
+          operationalises escalation control by embedding decision authority, policy thresholds, and review cycles into the architecture, rather than treating them as external guidance.
+        </p>
+
+        <h4>2.9 Standards, Frameworks, and Governance Practices</h4>
+        <p>
+          The governance of AI-enabled cyber defence can draw from established cyber security standards and emerging AI risk frameworks. At the cyber security level, widely referenced
+          structures include ISO/IEC 27001 for information security management, the NIST Cybersecurity Framework (CSF) for risk-based program structuring, and operational threat
+          taxonomies such as MITRE ATT&amp;CK for mapping adversary behaviour. These instruments help ensure that AI capability aligns with existing security management practices rather than
+          becoming a parallel, ungoverned technology layer.
+        </p>
+        <p>
+          For AI-specific governance, risk-based approaches are increasingly dominant in the literature and policy space. Such approaches classify AI systems by potential harm and set
+          proportional controls, including documentation, auditability, testing, and human oversight. Practical governance mechanisms include model lifecycle management (data governance,
+          training, validation, deployment, monitoring, and retirement), independent review for high-impact models, and continuous evaluation against drift and adversarial manipulation.
+          In national security contexts, these practices must additionally address confidentiality, operational tempo, and the need for resilient local capacity where dependence on
+          external providers creates strategic exposure.
+        </p>
+
+        <h4>2.10 Pakistan Context: Institutional Readiness and Policy Alignment</h4>
+        <p>
+          The relevance of the above literature to Pakistan is mediated by institutional readiness, policy alignment, and the maturity of inter-agency coordination. Pakistan’s cyber
+          ecosystem includes both civil and military stakeholders, regulators, and critical infrastructure operators. Within such a multi-actor environment, AI adoption must be structured
+          to avoid duplication, siloed intelligence, and inconsistent rules of engagement. This reinforces the importance of a national-level oversight structure and a phased roadmap that
+          prioritises governance and coordination before scaling AI deployments.
+        </p>
+        <p>
+          The financial sector illustrates the socio-technical dimension of readiness. Banking systems involve strict compliance requirements, operational constraints, and high public
+          sensitivity. AI-enabled monitoring in this domain must therefore be aligned with legal and regulatory safeguards, with clear separation between investigative leads and enforcement
+          decisions. Similarly, telecom and energy sectors require interoperable telemetry and shared incident response protocols to ensure that cross-sector threats are detected early and
+          managed coherently. The proposed framework provides an integrating architecture that can be implemented incrementally across sectors while maintaining unified national oversight.
+        </p>
+
+      
+        <h4>2.11 Threat Taxonomy for AI-Enabled Operations</h4>
+        <p>
+          To structure analysis, it is useful to distinguish between three categories of AI-related cyber risk. The first category is AI-enabled threat amplification, where adversaries
+          use AI to improve the scale, speed, or effectiveness of familiar tactics. Examples include automated spear-phishing content generation, faster vulnerability discovery, and adaptive
+          malware that modifies behaviour to evade detection. The second category is AI-targeting attacks, where adversaries attack AI systems themselves: poisoning training data, exploiting
+          model interfaces, or inducing misclassification. The third category is AI-governance failure, where defenders deploy AI without sufficient controls, resulting in harmful decisions,
+          legal violations, or erosion of trust. A national strategy must account for all three categories; focusing only on AI-enabled threats without securing AI systems and governance
+          creates systemic fragility.
+        </p>
+
+        <h4>2.12 Data Governance as a Strategic Enabler</h4>
+        <p>
+          Effective AI depends on data quality, availability, and governance. In national cyber defence, data governance is complicated by sensitivity, sectoral ownership, and legal
+          constraints. Yet without data governance, AI outputs become unreliable and governance oversight becomes impossible. Literature emphasises that data governance requires clear
+          ownership, classification, retention policies, and access control, as well as mechanisms for quality assurance and provenance tracking. For cyber defence, this extends to
+          telemetry normalization, time synchronisation, and consistent identity resolution across systems.
+        </p>
+        <p>
+          A practical national approach is to define a minimum viable telemetry standard for critical domains, specifying core log types (authentication, endpoint, network, application,
+          transaction), minimum fields, and secure exchange formats. This enables cross-sector correlation without forcing full data centralisation. It also supports auditability by ensuring
+          that AI outputs can be traced back to verifiable inputs. Data governance therefore becomes a strategic enabler for both operational effectiveness and legitimacy.
+        </p>
+
+        <h4>2.13 Capacity, Sovereignty, and Strategic Dependence</h4>
+        <p>
+          National cyber defence frameworks must consider sovereignty not only in territorial terms but in technological dependence. Heavy reliance on external AI providers, cloud services,
+          or proprietary security platforms can create strategic exposure, especially if service continuity, audit rights, or supply-chain integrity cannot be guaranteed. The literature on
+          digital sovereignty argues for balanced dependence: leveraging global technology while maintaining local capability in governance, critical operations, and the ability to sustain
+          defence functions during geopolitical disruption.
+        </p>
+        <p>
+          In the Pakistan context, this suggests that AI adoption should prioritise local competence, secure hosting for high-sensitivity deployments, and capacity-building partnerships
+          that transfer knowledge rather than create permanent dependency. Indigenous capability does not require building every component from scratch; it requires having sufficient
+          understanding and control to verify, govern, and sustain key systems. The phased roadmap therefore includes a maturity stage in which predictive defence is supported by stronger
+          local research, secure engineering, and governance maturity.
+        </p>
+
+        <h4>2.14 Summary of Conceptual Foundations</h4>
+        <p>
+          In summary, the conceptual foundations highlight that AI-enabled cyber defence is most effective when framed as a governed socio-technical system. Relevant AI techniques can
+          improve detection, correlation, and triage, but introduce new attack surfaces and governance risks. Human factors and escalation control are central to maintaining decision quality.
+          Standards and governance practices provide a foundation for auditability and accountability. Finally, national context matters: institutional readiness, cross-sector coordination,
+          and sovereignty concerns shape what is feasible and what safeguards are required. These foundations set the stage for the methodological approach and the integrated analysis that
+          follows.
+        </p>
+
+        <p>
+          Conceptually, this chapter also clarifies a practical boundary condition that is often missed in policy conversations: AI is not a substitute for governance. A model can flag
+          anomalies, cluster incidents, or generate summaries, but it cannot on its own determine proportionality, legality, or strategic timing. Those properties emerge from institutions:
+          decision authority, escalation thresholds, and accountability mechanisms. The framework proposed later therefore treats AI as an accelerant of situational awareness and
+          coordination, while deliberately preserving the social infrastructure that makes national defence stable.
+        </p>
+        <p>
+          This boundary condition is especially important where cyber incidents intersect with finance and public confidence. In such cases, the worst outcome is not only technical loss
+          but loss of trust in national institutions. When trust is a strategic asset, auditability and restraint are not administrative overhead; they are defensive capability. These ideas
+          motivate the framework’s emphasis on human validation, oversight architecture, and phased implementation.
+        </p>
+
+<h4>2.15 Related Work: National Models and Transferability Limits</h4>
+        <p>
+          A review of related work on national cyber defence models reveals two broad patterns. The first pattern is the establishment of central coordinating bodies that connect
+          intelligence, defence, law enforcement, and critical infrastructure operators. These models emphasise shared situational awareness, incident coordination, and national-level
+          exercises. The second pattern is the development of regulatory ecosystems that compel baseline controls and incident reporting in critical sectors, especially finance and telecom.
+          In practice, most national models blend these patterns, combining coordination mechanisms with sector governance.
+        </p>
+        <p>
+          However, literature also cautions against simplistic transfer of models across contexts. Institutional capacity, legal traditions, and sector maturity vary widely. A model that
+          works in one environment may create friction or duplication in another if organisational structures differ or if stakeholder incentives are misaligned. For Pakistan, the key
+          transferability lesson is to adopt principles rather than copy institutions: unify threat visibility, maintain human authority, enforce governance through auditable mechanisms,
+          and implement incrementally. These principles are reflected in the four pillars and the phased roadmap.
+        </p>
+        <p>
+          Finally, related work on cyber capability development emphasises that sustained improvement depends on talent pipelines, professionalisation, and routine collaboration between
+          institutions. AI adoption can accelerate capability if embedded in these broader development pathways, but cannot compensate for weak coordination, unclear authority, or poor
+          governance. This reinforces the study’s emphasis on capability development as a pillar, not an afterthought.
         </p>
 
       </section>
@@ -318,7 +482,7 @@
           Hay, 2006). Data are intended to remain at policy and strategic
           levels of abstraction.
         </p>
-
+      
         <h4>3.6 Methodological Robustness, Validity, and Limitations</h4>
         <p>
           Ensuring methodological robustness is critical in research examining emerging technologies within national security contexts, particularly where empirical data may be
@@ -337,6 +501,95 @@
           rather than isolated views. Third, publicly available data on sensitive incidents may be incomplete, therefore analysis focuses on structural vulnerabilities and strategic implications
           rather than operational detail. Finally, AI technologies and threat techniques evolve rapidly; the framework proposed here is therefore treated as adaptive rather than static,
           supporting periodic reassessment as technologies and conditions change.
+        </p>
+
+      
+        <h4>3.7 Research Design and Rationale for Mixed Methods</h4>
+        <p>
+          The research design is structured as an applied strategic study. It is applied because the intended outcome is a usable national cyber defence framework rather than a purely
+          theoretical model. It is strategic because the analysis operates at the level of national objectives, institutional coordination, and governance architecture. A mixed-methods
+          design is selected to balance two realities: (i) the need for contextual insight from experienced practitioners, and (ii) the need for a transparent mechanism to prioritise
+          threats and interventions. Qualitative evidence captures institutional dynamics and decision constraints; quantitative scoring introduces comparability and supports defensible
+          prioritisation for policy and capability planning.
+        </p>
+        <p>
+          The study follows a concurrent triangulation logic: qualitative interviews and quantitative scoring are collected within the same engagement, then integrated at the analysis
+          stage. This reduces the risk that one method dominates interpretation and enables direct comparison between narrative themes and structured risk judgements. The outcome is a
+          synthesis that is both context-sensitive and decision-oriented.
+        </p>
+
+        <h4>3.8 Sampling Strategy and Participant Selection</h4>
+        <p>
+          Participants are selected using purposive sampling, targeting individuals with professional exposure to national cyber security, digital governance, defence, policy, critical
+          infrastructure, or financial systems. The aim is not statistical representation but information richness: participants are expected to provide insight into threats, institutional
+          coordination challenges, governance constraints, and practical implementation considerations. Where access constraints limit diversity, this limitation is acknowledged, and
+          findings are interpreted as an informed expert assessment rather than a population-level measurement.
+        </p>
+        <p>
+          To manage potential bias, the study focuses on thematic convergence across interviews and treats isolated views as hypotheses requiring corroboration. Additionally, participant
+          responses are considered relative to their domain exposure (e.g., policy, operations, finance), supporting balanced interpretation across civil–military and sectoral viewpoints.
+        </p>
+
+        <h4>3.9 Data Collection Instruments</h4>
+        <p>
+          Two instruments are used. The first is a semi-structured interview guide aligned to the research objectives. It includes core questions on perceived threat evolution, AI-specific
+          risk amplification, governance expectations, human oversight requirements, and implementation feasibility. Probing questions are used to clarify assumptions and capture examples.
+          The second instrument is a quantitative scoring rubric used to assess selected threat categories across two primary dimensions: likelihood and impact. Likelihood captures the
+          perceived probability of occurrence within the national environment over a defined planning horizon; impact captures the expected severity of consequence at national scale.
+        </p>
+        <p>
+          Scoring is conducted using a simple five-point scale for each dimension. A short definition is provided to participants to support consistency, for example: (1) very low,
+          (3) moderate, and (5) very high. Scores are recorded alongside qualitative justification. This coupling is deliberate: the justification provides interpretive context and helps
+          identify whether differences in scoring arise from threat assumptions or institutional readiness assumptions.
+        </p>
+
+        <h4>3.10 Data Analysis Approach</h4>
+        <p>
+          Interview data is analysed using thematic analysis. Initial coding focuses on recurring concepts related to threat categories, institutional weaknesses, governance needs, and
+          implementation constraints. Codes are then grouped into higher-order themes aligned with the research objectives and the framework pillars. Quantitative scores are aggregated
+          to produce comparative threat prioritisation. Where appropriate, simple descriptive summaries (e.g., average and range) are used to identify consensus and divergence.
+        </p>
+        <p>
+          Integration occurs through a joint display logic: themes are compared with scoring outcomes to determine whether qualitative emphasis aligns with quantitative prioritisation.
+          Misalignments are treated as analytically valuable signals, often indicating uncertainty, contested assumptions, or capacity gaps. These insights are then translated into design
+          requirements for the strategic framework, ensuring that the framework reflects both perceived risk and implementation reality.
+        </p>
+
+        <h4>3.11 Reliability, Auditability, and Researcher Reflexivity</h4>
+        <p>
+          Reliability in qualitative research is supported through consistency of the interview guide, systematic coding, and preservation of an audit trail documenting how themes were
+          derived. For the scoring instrument, reliability is supported through standardised definitions and consistent application of the scale. Auditability is reinforced by linking
+          framework design decisions to the integrated evidence base (themes plus scoring rationale), enabling an examiner to trace how conclusions were reached.
+        </p>
+        <p>
+          Researcher reflexivity is also relevant in strategic studies where the researcher may have prior exposure to technology programmes or governance environments. Reflexivity is
+          addressed by explicitly separating descriptive findings (what participants said) from interpretive synthesis (how those findings inform framework design) and by acknowledging
+          that the framework is a proposed model subject to further evaluation and refinement.
+        </p>
+
+      
+        <h4>3.12 Data Handling, Confidentiality, and Information Classification</h4>
+        <p>
+          Research on national cyber defence inevitably intersects with sensitive information. The study is therefore designed to minimise collection of operationally sensitive details.
+          Interviews focus on strategic perceptions, institutional processes, and conceptual requirements rather than technical configurations, exploit details, or classified incidents.
+          Where examples are discussed, they are treated as illustrative and are recorded at a level of abstraction that prevents identification of specific systems or vulnerabilities.
+        </p>
+        <p>
+          Information classification principles guide data handling. Notes and transcripts (where used) are stored securely, access is restricted, and only aggregated findings are reported.
+          This approach supports ethical research practice while also improving feasibility: participants are more likely to engage openly when the research design clearly limits sensitive
+          disclosure. The goal is to produce a defensible strategic framework without creating unnecessary risk through documentation of sensitive operational information.
+        </p>
+
+        <h4>3.13 Ethical Approval Considerations and Participant Safeguards</h4>
+        <p>
+          Although the study is strategic and non-clinical, ethical safeguards remain essential. Participants provide informed consent, understand the purpose of the study, and may
+          decline to answer questions. Anonymity is maintained in reporting by avoiding names and identifying organisational roles beyond broad categories. Where power dynamics may exist
+          (for example, within hierarchical institutions), the research design avoids coercion by emphasising voluntary participation and by separating research activity from operational
+          command structures.
+        </p>
+        <p>
+          The ethical posture of the study aligns with the broader theme of trustworthy AI: governance and accountability are not merely topics of analysis but principles reflected in
+          how the research is conducted. This strengthens the legitimacy of the proposed framework by demonstrating that the research itself is governed responsibly.
         </p>
 
       </section>
@@ -489,7 +742,7 @@
           (Creswell, 2018).
         </p>
 
-
+        
         <h4>4.5 AI-Enabled Financial System Exploitation as an Emerging Threat Category</h4>
         <p>
           Expert interviews indicated consistent concern regarding the vulnerability of banking and financial institutions to AI-enabled cyber threats. Participants noted that incidents
@@ -541,6 +794,77 @@
           This linkage strengthens internal validity by demonstrating how empirical findings substantively inform framework design.
         </p>
 
+      
+        <h4>4.7 Extended Discussion: Implications for National Resilience and Deterrence</h4>
+        <p>
+          Beyond operational risk, the findings carry implications for national resilience and deterrence. Resilience in cyber defence is not simply the ability to restore services after
+          disruption; it is the capacity to absorb shocks while maintaining public confidence and institutional continuity. Interview insights suggest that adversaries exploit perception
+          gaps as much as technical gaps, using misinformation, deepfakes, and selective leaks to erode trust. This strengthens the argument that cyber defence must integrate crisis
+          communication, verification mechanisms, and rapid fact-checking alongside technical controls. AI can support these needs through anomaly detection and content analysis, but the
+          credibility of the response depends on governance: transparent processes, clear decision authority, and auditable evidence trails.
+        </p>
+        <p>
+          Deterrence in cyberspace is often conceptualised as deterrence by punishment or by denial. The results align more closely with deterrence by denial: improving detection,
+          hardening, and response coordination so that attacks are less likely to succeed or achieve strategic effect. Participants repeatedly emphasised that fragmented visibility and slow
+          coordination create exploitable windows. The proposed framework addresses this through national-level intelligence fusion (Pillar I) and decision-support for prioritisation and
+          resource allocation (Pillar II). However, deterrence by denial is only credible if institutions can demonstrate consistent implementation. This reinforces the importance of the
+          phased roadmap and capability development (Pillar IV), including joint exercises and shared standards across civil–military and regulator–operator interfaces.
+        </p>
+
+        <h4>4.8 Evidence Integration: How Quantitative Scoring Supports Qualitative Themes</h4>
+        <p>
+          The mixed-methods design enables a structured integration of evidence. Qualitative themes provide the “why” and “how” of risk, capturing institutional constraints, strategic
+          concerns, and contextual drivers. Quantitative scoring provides a comparative “which” by enabling prioritisation of threat categories under shared criteria. The combined analysis
+          supports a defensible prioritisation logic: high-impact threats that also show high likelihood are immediate priorities; high-impact but lower-likelihood threats require readiness
+          planning and capability development; and lower-impact threats can be managed through routine controls. This approach supports policy decisions without claiming false precision.
+        </p>
+        <p>
+          Importantly, the integration reveals where governance is a dominant variable. Where scores diverged between participants, divergence often reflected differing assumptions about
+          institutional readiness, detection capability, and coordination. Such divergence is itself an insight: it indicates the need for shared baselines, common threat language, and
+          national-level harmonisation of assessment practices. This further justifies the governance architecture proposed in Chapter 5.
+        </p>
+
+        <h4>4.9 Limitations of Findings and Implications for Interpretation</h4>
+        <p>
+          While the findings support robust strategic interpretation, they should be read as an informed assessment rather than an exhaustive empirical measurement of national threat
+          exposure. The results are bounded by access constraints, the evolving nature of AI-enabled threats, and the limited availability of incident data in sensitive domains. These
+          constraints do not undermine the framework’s value; rather, they reinforce the need for adaptive governance and continuous learning. The framework therefore functions as a
+          strategic scaffolding that can be updated as new evidence and operational lessons emerge.
+        </p>
+
+      
+        <h4>4.10 Sectoral Sensitivity: Why Finance and Telecom Require Special Treatment</h4>
+        <p>
+          The results indicate that while the framework applies across domains, certain sectors require enhanced safeguards due to systemic sensitivity. Finance is sensitive because it
+          underpins economic stability and provides pathways for illicit finance. Telecom is sensitive because it enables national connectivity and is a gateway to identity, authentication,
+          and communications metadata. When these sectors are compromised, the consequences extend beyond technical disruption to national-level confidence and governance legitimacy.
+        </p>
+        <p>
+          For these reasons, implementation should treat finance and telecom as early priorities for governance alignment and telemetry standardisation. In practice, this means shared
+          incident reporting thresholds, joint exercises, and consistent evidence standards. It also means that AI deployments in these sectors should be subject to stricter lifecycle controls,
+          independent review for high-impact models, and stronger auditing. These measures are not barriers; they are stabilisers that protect the legitimacy of AI-enabled cyber defence.
+        </p>
+
+        <h4>4.11 Scenario Vignettes as Analytical Anchors</h4>
+        <p>
+          To support interpretive clarity, the findings can be represented through scenario vignettes that reflect plausible national-level incidents. One vignette involves a coordinated
+          credential compromise campaign targeting government employees and financial administrators, using AI-generated phishing content and real-time adaptation. The operational threat is
+          account takeover; the strategic threat is access to systems that enable financial leakage or manipulation. A second vignette involves a misinformation surge during a crisis, where
+          deepfakes and selectively leaked documents erode trust in institutions. The operational threat is information integrity; the strategic threat is destabilisation and escalation.
+        </p>
+        <p>
+          These vignettes illustrate why the framework emphasises both technical and governance features. In the first vignette, AI assists detection and prioritisation, but human validation
+          ensures lawful action and prevents accidental disruption of legitimate services. In the second vignette, governance and communication coordination become essential, ensuring that
+          technical detection is paired with credible verification and public messaging mechanisms.
+        </p>
+
+        <h4>4.12 Summary of Results and Analytical Implications</h4>
+        <p>
+          Overall, the results support the conclusion that national cyber defence must be structured as a coordinated capability ecosystem. Threats are cross-sector, adaptive, and often
+          designed to exploit institutional seams. AI can strengthen detection and coordination, but also increases the importance of governance, auditability, and human authority. The
+          proposed framework and roadmap respond directly to these implications, providing a defensible pathway for capability evolution without sacrificing accountability or stability.
+        </p>
+
       </section>
 
       <!-- CHAPTER 5 -->
@@ -562,7 +886,7 @@
             Figure 5.1: AI-Enabled National Cyber Defence Framework (Overview)
           </h4>
           <div class="placeholder"> <img src="fw_overview_main.png" alt="overview"> </div>
-
+          
         <p>
           Figure 5.1 presents a conceptual overview of the proposed AI-enabled national cyber defence framework, illustrating how high-level national security objectives are translated into
           operational capability across both civil and military domains. The framework is anchored in resilience, deterrence, sovereignty, and stability, and is designed as an integrating layer
@@ -607,7 +931,7 @@
           <div class="placeholder">
             <img src="5.2 pillar 1 threatsituational.png" alt="threat Int flow">
           </div>
-
+          
         <p>
           Figure 5.2 demonstrates how AI can enhance visibility through multi-source data fusion and pattern analysis without automating defensive decisions. AI-assisted anomaly detection and
           correlation improve speed and coverage, while mandatory human analyst and command validation preserves accountability, contextual judgement, and escalation control before response coordination.
@@ -635,7 +959,7 @@
           <div class="placeholder">
 <img src="5.3 pillar 2 AIdenfence Model.png" alt="threat Int flow">
           </div>
-
+          
         <p>
           Figure 5.3 operationalises human control by placing human decision authority between AI recommendations and defensive action. The feedback loop supports learning and refinement,
           but remains subject to governance oversight so that performance improvement does not erode legality, accountability, or strategic restraint.
@@ -659,7 +983,7 @@
         <div id="fig-54" class="figure">
           <h4>Figure 5.4: Governance and Oversight Structure</h4>
           <div class="placeholder"><img src="5.4-pillar-3-human-looks.png" alt="humanoverlook"></div>
-
+          
         <p>
           Figure 5.4 frames governance as an operational architecture: a national oversight board integrates defence, IT, interior, legal, and policy functions, and ensures AI deployment is subject to
           legal compliance, ethical review, and technical audit. Approval is treated as part of a review cycle, supporting continuous monitoring and adaptation as threats and technologies evolve.
@@ -691,7 +1015,7 @@
         <div id="fig-55" class="figure">
           <h4>Figure 5.5: Phased Implementation Roadmap</h4>
           <div class="placeholder"><img src="5.5-pillar-5-shiftroadmap.png" alt="Roadmap"> </div>
-
+          
         <p>
           Figure 5.5 presents an incremental roadmap that prioritises governance and institutional readiness before scaling capability. Phase I establishes oversight and pilots decision-support tools;
           Phase II integrates civil–military coordination and sector onboarding; and Phase III focuses on maturity, indigenous capability, and continuous governance to sustain long-term resilience.
@@ -724,6 +1048,187 @@
           The framework implies a shift from ad hoc technology adoption toward institutionally governed AI integration aligned to national security objectives. Immediate policy priorities include formalised cross-sector coordination,
           regulator alignment for AI-enabled monitoring in critical domains, and sustained human-in-the-loop decision authority to reduce escalation risk. Future research should evaluate AI-assisted tools in pilot deployments, develop
           comparative analysis across national contexts, and deepen interdisciplinary examination of ethics, transparency, and accountability—particularly as AI increasingly influences decisions affecting civil infrastructure and financial stability.
+        </p>
+
+
+      
+        <h4>5.11 Operationalisation: Data, Processes, and Controls Across the Four Pillars</h4>
+        <p>
+          To ensure implementability, the proposed framework should be operationalised through concrete data flows, decision processes, and control mechanisms. Pillar I requires a
+          structured national telemetry approach that respects sector autonomy while enabling cross-sector correlation. Practically, this can be achieved through a federated model:
+          sector security operations centres (SOCs) retain primary control of raw logs, while a national repository ingests curated indicators, metadata, and anonymised features suitable
+          for correlation. This reduces privacy and sovereignty concerns while enabling the AI-assisted analysis layer to detect cross-sector patterns and coordinated campaigns.
+        </p>
+        <p>
+          Pillar II requires that AI models operate within defined decision boundaries. A practical approach is to define three classes of AI outputs: (i) informational outputs
+          (summaries, clustering, similarity search); (ii) prioritisation outputs (risk scoring, triage queues); and (iii) recommendation outputs (suggested actions with confidence and
+          rationale). Only the first two classes should be permitted to automate workflow routing; recommendation outputs should require human authorisation. This enables efficiency gains
+          without transferring operational control to opaque models.
+        </p>
+        <p>
+          Pillar III governance should be implemented through lifecycle controls and auditability. Every deployed model should have documentation describing purpose, data sources,
+          training/validation approach, known limitations, and intended operating conditions. Operational controls should include model versioning, access management, logging of all AI
+          outputs used in decision-making, and periodic review. Where models are used in high-impact domains (e.g., financial systems, national infrastructure), independent review and
+          stress testing should be mandatory, including adversarial testing and “failure mode” exercises. This ensures governance is measurable and enforceable, not aspirational.
+        </p>
+        <p>
+          Pillar IV capability development should extend beyond training to institutional learning. Recommended practices include joint red-team/blue-team exercises, incident simulation
+          across civil–military boundaries, and cross-sector tabletop exercises involving regulators (particularly in finance and telecom). These exercises should explicitly test human-in-the-loop
+          decision pathways and governance escalation thresholds. Over time, such institutional learning builds a national playbook culture that reduces response variance and improves coherence.
+        </p>
+
+        <h4>5.12 Key Performance Indicators and a National Maturity Model</h4>
+        <p>
+          A major challenge for cyber defence programmes is the absence of credible measures of progress. For the proposed framework, measurable indicators can be structured around
+          detection, decision, and recovery. Detection indicators include mean time to detect (MTTD), coverage of telemetry sources, and false positive/false negative rates at the analyst
+          triage stage. Decision indicators include mean time to validate (MTTV), proportion of AI recommendations overridden by humans (a useful indicator of calibration and operator
+          trust), and adherence to escalation thresholds. Recovery indicators include mean time to respond (MTTR), service restoration time for critical functions, and post-incident
+          closure quality (e.g., completeness of evidence trails and lessons learned).
+        </p>
+        <p>
+          A simple maturity model can support phased implementation. In early maturity, AI is used primarily for visibility and triage, with limited automation and strong manual controls.
+          Intermediate maturity includes cross-sector correlation and standardised governance processes. Advanced maturity includes predictive analysis and resilient indigenous capability,
+          supported by continuous governance, red teaming, and independent audits. Importantly, maturity should be defined by governance quality and institutional capability, not merely
+          by the sophistication of algorithms.
+        </p>
+
+        <h4>5.13 Risks and Safeguards: Preventing Overreach and Systemic Fragility</h4>
+        <p>
+          AI-enabled cyber defence introduces new risks that must be managed explicitly. These include automation bias, model drift, data poisoning, confidentiality leakage, and supply-chain
+          dependence on external AI services. Safeguards include strict access controls, secure model hosting for sensitive domains, periodic revalidation, and separation of duties between
+          model developers, operators, and auditors. Governance must also anticipate political and societal risk: the perception that AI systems operate without accountability can erode trust
+          even if systems are technically effective. This further justifies transparent oversight, ethical review, and auditable decision pathways.
+        </p>
+
+
+      
+        <h4>5.14 Role Allocation and Inter-Agency Interfaces</h4>
+        <p>
+          A recurring implementation challenge in national cyber defence is unclear role allocation. The proposed framework therefore assumes explicit interface definition between
+          operational defenders, sector regulators, policy authorities, and oversight bodies. Operational defenders (e.g., SOCs, incident response teams) are responsible for detecting
+          and managing incidents within their environments. Sector regulators (notably in finance and telecom) provide compliance expectations, incident reporting thresholds, and audit
+          requirements. Policy authorities set national objectives, establish rules of engagement, and authorise cross-sector coordination mechanisms. The oversight board provides the
+          governance layer for AI deployment approvals, model audits, and accountability mechanisms.
+        </p>
+        <p>
+          Interfaces should be supported by standard operating procedures: when events must be escalated, what evidence is required, what timelines apply, and who has decision authority.
+          This is especially important for events involving the financial system or national-level misinformation, where operational responses may require coordination with law,
+          regulatory authorities, and strategic communications. The framework treats these interfaces as part of architecture, not as optional coordination.
+        </p>
+
+        <h4>5.15 Model Lifecycle Governance and MLOps for Security</h4>
+        <p>
+          AI-enabled cyber defence requires a disciplined model lifecycle. In practice, this can be implemented through an MLOps-for-security approach: secure data pipelines, controlled
+          training environments, model validation gates, and monitored deployment. Validation should include performance evaluation on representative data, bias checks where relevant,
+          drift detection planning, and adversarial resilience testing. Deployment should include logging of model outputs, access control, and rollback mechanisms. Monitoring should
+          include periodic recalibration and revalidation, especially after major threat shifts or sector onboarding. Retirement should be planned to remove obsolete models and prevent
+          “zombie systems” from persisting without oversight.
+        </p>
+        <p>
+          For sensitive domains, the governance model should prioritise local hosting, restricted model access, and clear rules regarding external vendor involvement. Where external tools
+          are used, contracts should include audit rights, data handling restrictions, and continuity planning to reduce supply-chain risk. These safeguards are aligned with the principle
+          that AI is not just a capability layer; it is also a dependency that can create strategic exposure if unmanaged.
+        </p>
+
+        <h4>5.16 Practical Implementation Playbooks</h4>
+        <p>
+          To translate the framework into action, playbooks should be developed for high-priority scenarios identified in Chapter 4. Examples include: (i) coordinated phishing and
+          credential compromise across government and finance; (ii) deepfake-driven misinformation during a crisis; (iii) malware outbreaks affecting critical infrastructure; and
+          (iv) anomalous transaction patterns suggesting large-scale fraud. Each playbook should specify detection signals, validation steps, decision thresholds, escalation pathways,
+          and communication actions. Importantly, playbooks should include “human decision points” where authority is exercised explicitly, preventing automation drift into unreviewed action.
+        </p>
+
+
+      
+        <h4>5.17 Integration with Existing Cyber Security Functions</h4>
+        <p>
+          The framework is intended to integrate with existing cyber security functions rather than replace them. It complements risk management, security operations, incident response,
+          and compliance by providing an AI-enabled layer for intelligence fusion and decision-support. In practical terms, AI outputs should feed established processes such as threat
+          hunting, vulnerability management prioritisation, and incident triage. This reduces resistance and ensures that AI adoption enhances existing institutional routines.
+        </p>
+
+        <h4>5.18 Communication, Transparency, and Public Trust</h4>
+        <p>
+          Although the framework is designed for national cyber defence, its legitimacy depends on public trust in the institutions that implement it. Where AI systems influence decisions
+          affecting civil infrastructure or financial stability, transparency becomes a strategic asset. This does not require revealing sensitive operational details; it requires a credible
+          governance story: clear oversight, documented decision pathways, and audit mechanisms that can be invoked when accountability is required. Ethical review and legal compliance are
+          therefore not peripheral—they are central to sustaining trust in AI-enabled defence.
+        </p>
+
+        <h4>5.19 Cross-Border Cooperation and Intelligence Partnerships</h4>
+        <p>
+          National cyber defence cannot be isolated from international dynamics. Threat actors operate across borders, and intelligence partnerships can improve visibility and attribution.
+          The framework accommodates this through Pillar I’s multi-source intelligence model, including partners as a data source category. Governance mechanisms must define what information
+          can be shared, under what conditions, and how sensitive data is protected. Structured partnerships can strengthen national resilience while preserving sovereignty through clear
+          agreements and audit-friendly exchange protocols.
+        </p>
+
+        <h4>5.20 Summary of Strategic Framework</h4>
+        <p>
+          In summary, the AI-enabled national cyber defence framework provides a coherent architecture linking national objectives to operational capability. It is grounded in AI-assisted
+          visibility, human decision authority, enforceable governance, and phased capability development. The framework is deliberately pragmatic: it can be implemented incrementally,
+          measured through clear indicators, and adapted through continuous review as threats and technologies evolve.
+        </p>
+
+
+      
+        <h4>5.21 Evaluation Strategy and Evidence Standards</h4>
+        <p>
+          AI adoption without evaluation produces “capability theatre”: impressive tools with uncertain benefit. A national programme should therefore define evidence standards for AI
+          contributions to cyber defence. Evaluation should include technical metrics (precision, recall, false positive rates) but also operational metrics: analyst time saved, improved
+          prioritisation, and reduced time-to-validate. For strategic settings, evaluation should also consider governance outcomes: auditability of decisions, compliance with escalation
+          thresholds, and the frequency of override decisions as a signal of calibrated trust.
+        </p>
+        <p>
+          Evidence standards should be documented in a national assurance framework for AI-enabled defence tools. This can include test datasets (where permissible), simulation exercises,
+          and structured post-incident review templates that capture how AI outputs influenced decisions. Over time, such standards enable the programme to distinguish between tools that
+          genuinely improve defence posture and tools that merely increase alert volume.
+        </p>
+
+        <h4>5.22 Security of the AI Systems Themselves</h4>
+        <p>
+          Because AI systems become part of the defensive infrastructure, they must be secured. This includes hardening model serving endpoints, limiting access to training data,
+          preventing unauthorised model extraction, and monitoring for suspicious query patterns that could indicate adversarial probing. Data poisoning risk can be reduced by applying
+          integrity controls to telemetry pipelines, using anomaly detection on training data, and employing controlled retraining schedules with validation gates.
+        </p>
+        <p>
+          National security contexts also require resilience planning: if AI systems become unavailable, operations must degrade gracefully to conventional processes. This implies that AI
+          should be treated as a decision-support accelerator rather than a single point of failure. Backup playbooks and manual procedures should remain viable and practised through exercises.
+        </p>
+
+        <h4>5.23 Annex Integration and Documentation Discipline</h4>
+        <p>
+          The annexes referenced in this document provide the supporting instruments for the mixed-methods approach: the interview guide, the scoring rubric, and a sample aggregation
+          template for joint displays. These annexes are kept as separate documents to preserve readability in the main narrative and to support controlled revision during the research
+          process. In implementation terms, this separation also models good governance practice: core policy narrative remains stable, while operational instruments can be updated as
+          learning accumulates.
+        </p>
+
+
+      
+        <h4>5.24 Financial Domain Application Example</h4>
+        <p>
+          To illustrate practical applicability, consider how the framework would operate in the financial domain. Under Pillar I, financial institutions contribute curated indicators
+          (e.g., anomalous authentication trends, suspicious endpoint telemetry, and transaction risk features) to the national threat repository through a controlled reporting channel.
+          AI-assisted analysis correlates these indicators with open-source intelligence, partner feeds, and cross-sector telemetry to identify coordinated campaigns. Importantly, this
+          correlation does not expose raw customer data to national repositories; it relies on metadata, anonymised features, and event fingerprints suitable for pattern detection.
+        </p>
+        <p>
+          Under Pillar II, the decision-support layer prioritises events for human validation. For example, a sudden shift in transaction patterns combined with unusual login geography
+          may trigger a high-priority recommendation to the institution’s security team. Human decision authority reviews the evidence, confirms whether the behaviour is legitimate
+          (e.g., a planned system change) or malicious, and determines the appropriate response. Responses may include account lockouts, enhanced verification, temporary transaction
+          throttling, or coordinated customer communication. Where escalation thresholds are met, the event is elevated to national coordination for cross-institution pattern analysis.
+        </p>
+        <p>
+          Under Pillar III, governance ensures that AI tools used in finance are subject to stricter assurance. Model documentation, audit logs, and periodic independent review support
+          regulatory alignment. Ethical review focuses on fairness and unintended harm, for example ensuring that risk models do not systematically disadvantage specific groups without
+          justified security rationale. Technical audits test resilience against adversarial manipulation, such as attempts to shape behaviour below alert thresholds.
+        </p>
+        <p>
+          Under Pillar IV, capability development includes joint exercises between financial institutions, regulators, and national cyber defence actors. Exercises test both technical
+          detection and governance decision points: when to escalate, what evidence is required, how to coordinate public messaging, and how to preserve continuity of critical payment
+          systems. Over time, this creates a shared operational culture and reduces response variability between institutions. This example demonstrates that the framework can be applied
+          concretely while preserving sector autonomy, privacy, and lawful oversight.
         </p>
 
 
@@ -831,7 +1336,115 @@
         End of draft - Built for fast review and sharing - Next planned
         enhancement: banking/illicit finance threat integration across
         Chapters 2, 4, and 5.
-      </p>
+      This concludes the present study and proposed roadmap.</p>
+    
+      <!-- CHAPTER 6 -->
+      <section id="ch6">
+        <h2>Chapter 6 - Conclusion and Recommendations</h2>
+
+        <h3>6.1 Conclusion</h3>
+        <p>
+          This study proposed a strategic framework for AI-enabled national cyber defence tailored to Pakistan’s security environment and institutional realities. The central argument is
+          that effective adoption of Artificial Intelligence in cyber defence requires more than technology acquisition: it requires an architecture that translates national security
+          objectives into operational capability through governance, human decision authority, and phased implementation. The framework is therefore designed as an integrating layer that
+          strengthens visibility, coordination, and resilience across civil and military domains while preserving accountability and escalation control.
+        </p>
+        <p>
+          The mixed-methods approach supported this argument by combining qualitative expert insight with structured quantitative scoring. Interview themes highlighted three consistent
+          requirements: improved situational awareness, explicit human control over AI-supported decisions, and governance structures that are operational rather than merely declaratory.
+          Quantitative scoring supported prioritisation of threat categories and underscored the strategic importance of cross-sector threats, including financial system exploitation and
+          perception-based destabilisation. The integrated interpretation demonstrated how these findings inform the design of Pillars I–IV and the phased roadmap.
+        </p>
+
+        <h3>6.2 Recommendations</h3>
+        <p>
+          Based on the findings and framework design, several actionable recommendations are advanced. First, Pakistan should formalise a national AI–cyber oversight mechanism with
+          cross-sector representation and clear decision authority. This mechanism should oversee model lifecycle governance, approve high-impact AI deployments, and enforce auditability.
+          Second, a federated national threat intelligence approach should be implemented to enable cross-sector correlation while respecting sector autonomy and confidentiality. Third,
+          human-in-the-loop decision pathways should be codified through playbooks and escalation thresholds, ensuring that AI outputs remain decision-support rather than autonomous
+          execution. Fourth, capability development should be institutionalised through joint exercises, skills programmes, and continuous learning cycles that include regulators and
+          critical infrastructure operators. Finally, phased implementation should be adopted as a strategic principle: governance and pilots first, integration next, and maturity and
+          indigenous capability last.
+        </p>
+
+        <h3>6.3 Closing Note</h3>
+        <p>
+          The proposed framework is intentionally adaptive. AI technologies, threat techniques, and regulatory environments will evolve, and national cyber defence architectures must
+          evolve accordingly. By embedding governance, human authority, and continuous review into the design, the framework provides Pakistan with a defensible pathway to strengthen
+          cyber resilience and strategic stability while leveraging the benefits of Artificial Intelligence responsibly.
+        </p>
+      
+        <h3>6.4 Future Work and Institutional Learning</h3>
+        <p>
+          The framework should be treated as a living architecture. Future work should focus on empirical evaluation in controlled pilot deployments. Such pilots can test the practical
+          performance of AI-assisted threat analysis, the effectiveness of human-in-the-loop decision pathways, and the usability of governance mechanisms under operational pressure.
+          Evaluation should consider not only detection accuracy but also decision quality, evidence traceability, and the impact on response coordination across institutions.
+        </p>
+        <p>
+          Institutional learning is particularly important in environments where threats evolve rapidly. A national cyber defence programme should therefore establish continuous learning
+          cycles: incident reviews, after-action reports, cross-sector exercises, and periodic governance reassessment. Over time, this creates institutional memory and reduces dependence
+          on individual expertise. AI can support learning by identifying recurring patterns and recommending improvements, but governance must ensure that such learning does not become an
+          unreviewed automated policy engine.
+        </p>
+
+        <h3>6.5 Policy Implications for Financial Security and Counter-Illicit Finance</h3>
+        <p>
+          The financial cybercrime dimension reinforces that cyber defence is inseparable from financial integrity. Policy implications include stronger alignment between cyber monitoring
+          and anti-money laundering/counter-terrorism financing processes, shared evidence standards, and coordinated escalation pathways for suspicious patterns that may indicate systemic
+          fraud or illicit finance. This alignment must be governed carefully: AI outputs should support investigation and prioritisation, while enforcement decisions remain subject to due
+          process and human authority.
+        </p>
+
+        <h3>6.6 Final Recommendations for Implementation Sequencing</h3>
+        <p>
+          Implementation sequencing should prioritise governance and shared baselines. In the first stage, establish oversight, define telemetry and evidence standards, and pilot AI tools
+          for visibility and triage. In the second stage, integrate cross-sector correlation, harmonise playbooks, and expand workforce capability through joint exercises. In the third
+          stage, pursue maturity: indigenous capability development, predictive defence under governance, and continuous auditing and red teaming. This sequencing reduces risk of overreach
+          and ensures that capability development is matched by governance maturity.
+        </p>
+
+      
+        <h3>6.7 Practical Next Steps for the Research Programme</h3>
+        <p>
+          From a research perspective, the immediate next step is to finalise and administer the interview guide and scoring rubric across a balanced set of participants. After
+          transcription and coding, the thematic map can be refined and cross-checked against scoring outputs. A joint display table should then be produced to show, objective by objective,
+          how qualitative themes and quantitative prioritisation converge. This table becomes a defensible bridge between evidence and framework design decisions.
+        </p>
+        <p>
+          A second step is to translate the framework into a small number of pilotable prototypes. Examples include: a prototype threat intelligence fusion dashboard that ingests curated
+          indicators from multiple sources; a controlled recommendation engine that prioritises incidents for analyst validation; and a governance workflow that logs model outputs and approval
+          decisions. These pilots need not be operationally deployed to demonstrate value; they can be evaluated in simulated environments using synthetic data and scenario exercises.
+        </p>
+        <p>
+          A third step is to formalise evaluation criteria in collaboration with stakeholders, ensuring that success is defined by operational and governance outcomes rather than by
+          algorithmic novelty. This includes defining acceptable false positive thresholds, required evidence trails, escalation triggers, and audit requirements. In a disciplined programme,
+          these criteria become the guardrails that prevent drift from decision-support into uncontrolled automation.
+        </p>
+
+      
+        <h3>6.8 Closing Reflection on Trustworthy Power</h3>
+        <p>
+          Cyber defence is ultimately about trust: trust that critical services will function, trust that institutions can respond coherently under pressure, and trust that defensive
+          capability will be used lawfully and proportionately. Artificial Intelligence can increase power by compressing time and expanding visibility, but it also concentrates risk.
+          When decisions become faster, the consequences of error and misjudgement become larger. This is why the framework places governance and human authority at the centre.
+        </p>
+        <p>
+          In practical terms, trustworthy AI-enabled defence is not achieved through a single control or policy statement. It is achieved through disciplined habits: evidence trails,
+          review cycles, escalation thresholds, and continuous learning. These habits are institutional, not technical. The proposed pillars and roadmap provide a structured pathway to
+          build those habits while still harnessing AI’s operational advantages. The result is a defence posture that is stronger not only because it is more capable, but because it is
+          more accountable and therefore more sustainable.
+        </p>
+
+      
+        <p>
+          Put differently: the objective is not “maximum automation,” but maximum defensible advantage. A defence posture that is fast but unaccountable is brittle; a posture that is
+          accountable but slow is vulnerable. The framework’s purpose is to balance speed with legitimacy, and capability with restraint, so that national cyber defence can scale without
+          destabilising the very systems it is meant to protect.
+        </p>
+
+      </section>
+
+
     </main>
   </div>
 </body>
